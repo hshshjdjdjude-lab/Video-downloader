@@ -1,0 +1,314 @@
+/* استایل کلی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* هدر */
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* کارت اصلی */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* گروه ورودی */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#urlInput {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Vazirmatn', sans-serif;
+    transition: border-color 0.3s;
+}
+
+#urlInput:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+#fetchBtn {
+    padding: 15px 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: transform 0.3s;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+#fetchBtn:hover {
+    transform: translateY(-2px);
+}
+
+#fetchBtn:active {
+    transform: translateY(0);
+}
+
+/* باکس خطا */
+.error-box {
+    background: #fee;
+    color: #c33;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-right: 5px solid #c33;
+}
+
+/* اطلاعات ویدیو */
+.video-info {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-right: 5px solid #667eea;
+}
+
+.thumbnail-container {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.thumbnail-container img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.video-duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.details {
+    flex: 1;
+}
+
+.details h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.details p {
+    color: #666;
+    margin: 5px 0;
+}
+
+/* کیفیت‌ها */
+.quality-section {
+    margin-top: 30px;
+}
+
+.quality-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.quality-btn {
+    padding: 12px;
+    background: #f0f0f0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.quality-btn:hover {
+    background: #e0e0e0;
+    border-color: #667eea;
+}
+
+.quality-btn.selected {
+    background: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+/* دکمه‌های دانلود */
+.download-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.download-btn, .audio-btn {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: transform 0.3s;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.download-btn {
+    background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+    color: white;
+}
+
+.audio-btn {
+    background: linear-gradient(135deg, #2196F3 0%, #0D47A1 100%);
+    color: white;
+}
+
+.download-btn:hover, .audio-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* نوار پیشرفت */
+.progress-container {
+    background: #f0f0f0;
+    border-radius: 10px;
+    height: 30px;
+    margin: 20px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.progress-container span {
+    position: absolute;
+    top: 0;
+    right: 50%;
+    transform: translateX(50%);
+    line-height: 30px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0,0,0,0.5);
+}
+
+.status-text {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+/* راهنما */
+.instructions ol {
+    margin-right: 20px;
+    margin-top: 15px;
+}
+
+.instructions li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.note {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1565c0;
+}
+
+/* فوتر */
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    padding: 20px;
+    opacity: 0.8;
+}
+
+.disclaimer {
+    font-size: 12px;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+    .video-info {
+        flex-direction: column;
+    }
+    
+    .thumbnail-container img {
+        width: 100%;
+    }
+    
+    .download-buttons {
+        flex-direction: column;
+    }
+    
+    .input-group {
+        flex-direction: column;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+}
+

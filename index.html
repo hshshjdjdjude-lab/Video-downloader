@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دانلودر یوتیوب رایگان</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- هدر -->
+        <header>
+            <h1><i class="fab fa-youtube"></i> YouTube Downloader</h1>
+            <p class="subtitle">دانلود رایگان ویدیو از یوتیوب با کیفیت مختلف</p>
+        </header>
+
+        <!-- بخش اصلی -->
+        <main>
+            <div class="card">
+                <h2><i class="fas fa-link"></i> لینک یوتیوب را وارد کنید</h2>
+                
+                <div class="input-group">
+                    <input type="text" id="urlInput" placeholder="مثال: https://www.youtube.com/watch?v=xxxxx">
+                    <button id="fetchBtn">
+                        <i class="fas fa-search"></i> دریافت اطلاعات
+                    </button>
+                </div>
+
+                <!-- باکس نمایش خطا -->
+                <div id="errorBox" class="error-box" style="display: none;">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span id="errorText"></span>
+                </div>
+
+                <!-- نمایش اطلاعات ویدیو -->
+                <div id="videoInfo" class="video-info" style="display: none;">
+                    <div class="thumbnail-container">
+                        <img id="videoThumbnail" src="" alt="تصویر ویدیو">
+                        <div class="video-duration" id="videoDuration"></div>
+                    </div>
+                    
+                    <div class="details">
+                        <h3 id="videoTitle"></h3>
+                        <p id="videoChannel"></p>
+                        <p id="videoViews"></p>
+                    </div>
+                </div>
+
+                <!-- انتخاب کیفیت -->
+                <div id="qualitySection" class="quality-section" style="display: none;">
+                    <h3><i class="fas fa-hd"></i> انتخاب کیفیت دانلود</h3>
+                    <div id="qualityOptions" class="quality-options">
+                        <!-- کیفیت‌ها اینجا نمایش داده می‌شوند -->
+                    </div>
+                    
+                    <div class="download-buttons">
+                        <button id="downloadBtn" class="download-btn">
+                            <i class="fas fa-download"></i> دانلود ویدیو
+                        </button>
+                        <button id="audioBtn" class="audio-btn">
+                            <i class="fas fa-music"></i> فقط صوت (MP3)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- نوار پیشرفت -->
+                <div id="progressSection" style="display: none;">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                        <span id="progressText">0%</span>
+                    </div>
+                    <p id="statusText" class="status-text"></p>
+                </div>
+            </div>
+
+            <!-- راهنما -->
+            <div class="instructions card">
+                <h3><i class="fas fa-question-circle"></i> راهنمای استفاده</h3>
+                <ol>
+                    <li>لینک ویدیوی یوتیوب را کپی کنید</li>
+                    <li>لینک را در باکس بالا قرار دهید</li>
+                    <li>روی دکمه "دریافت اطلاعات" کلیک کنید</li>
+                    <li>کیفیت مورد نظر را انتخاب کنید</li>
+                    <li>روی دکمه دانلود کلیک کنید</li>
+                </ol>
+                <div class="note">
+                    <i class="fas fa-info-circle"></i>
+                    <strong>توجه:</strong> این ابزار فقط برای ویدیوهای عمومی قابل استفاده است.
+                </div>
+            </div>
+        </main>
+
+        <!-- فوتر -->
+        <footer>
+            <p>© 2024 YouTube Downloader - ساخته شده با ❤️</p>
+            <p class="disclaimer">
+                این ابزار برای دانلود ویدیوهای شخصی و آموزشی طراحی شده است.
+                لطفاً به قوانین کپی‌رایت احترام بگذارید.
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
